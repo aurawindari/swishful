@@ -172,7 +172,7 @@
             }
             filterCtx.putImageData(imgData, 0, 0);
           } catch (err) {
-            filterCtx.filter = 'grayscale(100%) contrast(1.35)';
+            filterCtx.filter = 'grayscale(100%) contrast(1.0) brightness(1.05)';
             filterCtx.clearRect(0, 0, img.width, img.height);
             filterCtx.drawImage(img, 0, 0);
             filterCtx.filter = 'none';
